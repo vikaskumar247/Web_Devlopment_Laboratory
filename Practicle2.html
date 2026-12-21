@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Purpose: Online registration page for a college hackathon (Practical 2 - HTML5 Web Page Development) -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeSprint Hackathon - Registration</title>
+</head>
+<body>
+
+    <h1>CodeSprint Hackathon 2027</h1>
+    <p>
+        CodeSprint is a one-day college hackathon where students build creative projects,
+        solve real-life problems and win exciting prizes.
+    </p>
+    <hr>
+
+    <h2>Registration Form</h2>
+    <form>
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10"
+               title="Enter a 10-digit phone number" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <fieldset>
+            <legend>Event Category</legend>
+
+            <input type="radio" id="web" name="category" value="web" required>
+            <label for="web">Web Development</label><br>
+
+            <input type="radio" id="app" name="category" value="app">
+            <label for="app">App Development</label><br>
+
+            <input type="radio" id="ai" name="category" value="ai">
+            <label for="ai">AI and Machine Learning</label>
+        </fieldset>
+        <br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions.</label><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
