@@ -1,0 +1,68 @@
+/* Colours, fonts and background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f8;
+    color: #222;
+}
+
+header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Flexbox layout for course sections */
+.courses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Border, margin, padding and width */
+.course {
+    width: 30%;
+    margin: 0;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #1e3a5f;
+    border-radius: 10px;
+}
+
+.course h2 {
+    color: #1e3a5f;
+}
+
+a {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+/* Pseudo-class: hover effect */
+.course:hover {
+    background-color: #fff6d6;
+    border-color: #e6a100;
+}
+
+a:hover {
+    color: #d35400;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Media query for mobile screens */
+@media (max-width: 768px) {
+    .courses {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .course {
+        width: auto;
+    }
+}
